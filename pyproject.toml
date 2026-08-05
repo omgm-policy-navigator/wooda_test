@@ -21,6 +21,7 @@ dev = [
 
 [tool.setuptools.packages.find]
 where = ["src/backend"]
+include = ["policy_navigator*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -35,6 +35,9 @@ This repository owns the backend service for the OMGM policy navigator MVP. It p
 ## Documentation Standards
 
 - README stays short and links to focused docs.
+- API, DB, and RAG/LLM contracts belong in `docs/contracts`.
+- Phase plans, progress, and verification records belong in `docs/phases/<phase>`.
+- Security rules belong in `docs/security.md`.
 - Architecture and module ownership belong in `docs/architecture.md`.
 - Development commands and phase notes belong in `docs/development.md`.
 - Durable decisions belong in `docs/decisions.md`.
