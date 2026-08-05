@@ -52,3 +52,9 @@ The first persistent schema should cover `category`, `policy`, `policy_rule`, `q
 - `src/ai-engine/pyproject.toml`: split-ready AI engine package metadata.
 - `src/ai-engine/requirements.txt`: ai-engine runtime dependencies.
 - `src/ai-engine/requirements-dev.txt`: ai-engine development dependencies.
+
+## Dependency Isolation
+
+- `src/backend` declares API-service dependencies only: FastAPI, Uvicorn, SQLAlchemy, Alembic, and Pydantic settings.
+- `src/ai-engine` declares AI-engine runtime dependencies only and must not depend on FastAPI or Uvicorn.
+- Heavy AI packages such as `torch`, `sentence-transformers`, and `transformers` must not be added to backend-service dependencies.

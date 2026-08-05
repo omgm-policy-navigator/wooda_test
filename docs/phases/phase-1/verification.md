@@ -39,7 +39,7 @@ Result: passed. `All checks passed!`
 .\.venv\Scripts\python.exe -m pytest -p no:cacheprovider
 ```
 
-Result: passed. `14 passed, 1 warning`.
+Result: pending final run after dependency boundary review updates.
 
 ```powershell
 git diff --check
@@ -60,3 +60,17 @@ docker compose -f compose.yaml -f compose.dev.yaml run --rm backend alembic upgr
 ```
 
 Reason: Compose files, Alembic config, SQLAlchemy models, and migrations are not present in Phase 1.
+
+## Dependency Boundary Review Checks
+
+- P1-1 backend-service dependency isolation is covered by `tests/test_dependency_boundaries.py`.
+- P1-2 ignore/env baseline remains covered by `tests/test_security_baseline.py`.
+- P2-1 FastAPI app factory remains covered by `tests/test_app_factory.py`.
+- P2-2 package `__init__.py` and import boundaries are covered by `tests/test_package_structure.py`.
+
+## Dependency Isolation Review Checks
+
+- P1-1 backend-service and ai-engine dependency separation is covered by `tests/test_dependency_boundaries.py`.
+- P1-2 `.gitignore` and `.env.example` baseline remains covered by `tests/test_security_baseline.py`.
+- P2-1 FastAPI app factory remains covered by `tests/test_app_factory.py`.
+- P2-2 layered package `__init__.py` and import paths are covered by `tests/test_package_structure.py`.
