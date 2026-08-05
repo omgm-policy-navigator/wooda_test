@@ -14,7 +14,7 @@
 .\.venv\Scripts\python.exe -m pytest -p no:cacheprovider
 ```
 
-Result: passed. `3 passed, 1 warning`.
+Result: passed. `9 passed, 1 warning`.
 
 Warning: FastAPI/Starlette TestClient reports an `httpx` deprecation warning. This is not blocking Phase 0.
 
@@ -57,3 +57,10 @@ docker compose -f compose.yaml -f compose.dev.yaml run --rm backend ruff check a
 ```
 
 Reason: Compose files and Ruff toolchain are not present in Phase 0.
+
+## Code Review Follow-up Checks
+
+- P1-1 secret/generated file ignore rules are covered by `tests/test_security_baseline.py`.
+- P1-2 pgvector bootstrap SQL is covered by `tests/test_security_baseline.py`.
+- P2-1 FastAPI app factory shape is covered by `tests/test_app_factory.py`.
+- P2-2 Vite API base URL contract is covered by `tests/test_frontend_contract.py`.

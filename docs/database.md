@@ -33,3 +33,9 @@ CREATE EXTENSION IF NOT EXISTS vector;
 ```
 
 When Alembic is introduced, the first migration should either execute the same statement or document that the infra bootstrap script is mandatory before migrations run.
+
+## Merge Review Checklist
+
+- `CREATE EXTENSION IF NOT EXISTS vector;` is present in `src/infra/postgres/init/001-enable-pgvector.sql`.
+- Future Alembic migrations that create `policy_document.embedding` must either run the same statement first or document that the infra bootstrap has already run.
+- Phase 0 intentionally has no SQLAlchemy engine/session or Alembic environment, so the bootstrap script is the fixed precondition contract.
