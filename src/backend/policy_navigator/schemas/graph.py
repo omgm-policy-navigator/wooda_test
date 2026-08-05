@@ -2,7 +2,6 @@ from typing import Literal
 
 from policy_navigator.schemas.common import StrictSchema
 
-
 GraphNodeType = Literal["USER", "CATEGORY", "POLICY", "CONDITION", "ACTION", "TIME"]
 GraphEdgeType = Literal[
     "CANDIDATE",

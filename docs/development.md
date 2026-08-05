@@ -42,3 +42,9 @@ Use this document for short-lived development notes only when they affect the cu
 - Confirm the initial PostgreSQL schema and migration tool.
 - Add policy rule evaluation fixtures before implementing scoring.
 - Define RAG document ingestion and administrator verification boundaries.
+
+## Lint
+
+```powershell
+ruff check src/backend src/ai-engine tests
+```

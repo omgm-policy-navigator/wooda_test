@@ -1,3 +1,3 @@
-from policy_navigator.api.app import create_app
+from policy_navigator.app.factory import create_app
 
 app = create_app()

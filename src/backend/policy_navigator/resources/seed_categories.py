@@ -3,7 +3,10 @@ SEED_CATEGORIES = [
         "id": 1,
         "code": "HOUSING",
         "name": "\uc8fc\uac70",
-        "description": "\uc784\ucc28\ubcf4\uc99d\uae08, \uacf5\uacf5\uc784\ub300 \ub4f1 \uc8fc\uac70 \uc815\ucc45",
+        "description": (
+            "\uc784\ucc28\ubcf4\uc99d\uae08, "
+            "\uacf5\uacf5\uc784\ub300 \ub4f1 \uc8fc\uac70 \uc815\ucc45"
+        ),
         "display_order": 1,
     },
     {
@@ -24,7 +27,10 @@ SEED_CATEGORIES = [
         "id": 4,
         "code": "TAX",
         "name": "\uc138\uc81c",
-        "description": "\ud63c\uc778, \uc8fc\uac70, \ucd9c\uc0b0 \uad00\ub828 \uc138\uc81c \ud61c\ud0dd",
+        "description": (
+            "\ud63c\uc778, \uc8fc\uac70, \ucd9c\uc0b0 "
+            "\uad00\ub828 \uc138\uc81c \ud61c\ud0dd"
+        ),
         "display_order": 4,
     },
     {

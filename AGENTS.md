@@ -9,10 +9,13 @@ This repository owns the backend service for the OMGM policy navigator MVP. It p
 - `src/backend` owns the FastAPI backend package.
 - `src/frontend` owns the future React/Vite application.
 - `src/infra` owns future Docker, database, and deployment wiring.
+- `src/ai-engine` owns the future Python RAG and Local LLM runtime boundary.
 
+- Keep backend application assembly in `src/backend/policy_navigator/app`.
 - Keep backend HTTP concerns in `src/backend/policy_navigator/api`.
 - Keep backend settings and logging in `src/backend/policy_navigator/core`.
 - Keep policy concepts and rule result types in `src/backend/policy_navigator/domain`.
+- Keep future SQLAlchemy entities in `src/backend/policy_navigator/models`; never reuse them as API schemas.
 - Keep use-case orchestration in `src/backend/policy_navigator/services`.
 - Keep temporary backend seed data in `src/backend/policy_navigator/resources`; do not store real scraped policy corpora there.
 - Route handlers should call services instead of owning domain decisions directly.
@@ -21,6 +24,7 @@ This repository owns the backend service for the OMGM policy navigator MVP. It p
 ## Code Standards
 
 - Target Python 3.12.
+- Run Ruff before pushing Python code changes.
 - Prefer typed functions and Pydantic models at external boundaries.
 - Load configuration from environment variables through `core.config`.
 - Do not commit `.env`, virtual environments, logs, local data, build artifacts, or generated caches.
