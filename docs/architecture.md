@@ -43,3 +43,12 @@ The first persistent schema should cover `category`, `policy`, `policy_rule`, `q
 - RAG and LLM contract: [RAG and LLM Contract](contracts/rag-llm.md)
 - Security baseline: [Security](security.md)
 - Phase record: [Phase 0 Plan](phases/phase-0/plan.md)
+
+## Phase 1 Runtime Roots
+
+- `src/backend/pyproject.toml`: split-ready FastAPI backend-service package metadata.
+- `src/backend/requirements.txt`: backend-service runtime dependencies.
+- `src/backend/requirements-dev.txt`: backend-service development dependencies.
+- `src/ai-engine/pyproject.toml`: split-ready AI engine package metadata.
+- `src/ai-engine/requirements.txt`: ai-engine runtime dependencies.
+- `src/ai-engine/requirements-dev.txt`: ai-engine development dependencies.

@@ -22,6 +22,12 @@ For auto-reload during development, run `uvicorn policy_navigator.main:app --rel
 pytest
 ```
 
+## Lint
+
+```powershell
+ruff check src/backend src/ai-engine tests
+```
+
 ## Docs
 
 - [Product Idea](docs/product-idea.md)
@@ -31,6 +37,7 @@ pytest
 - [Database Contract](docs/contracts/database.md)
 - [RAG and LLM Contract](docs/contracts/rag-llm.md)
 - [Phase 0 Plan](docs/phases/phase-0/plan.md)
+- [Phase 1 Plan](docs/phases/phase-1/plan.md)
 - [Security](docs/security.md)
 - [Data Design](docs/data-design.md)
 - [Database Setup](docs/database.md)

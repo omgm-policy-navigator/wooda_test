@@ -1,6 +1,6 @@
 from fastapi.testclient import TestClient
 
-from policy_navigator.api.app import create_app
+from policy_navigator.app.factory import create_app
 
 
 def test_categories_are_ordered_mvp_policy_fields() -> None:
