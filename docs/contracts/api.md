@@ -8,12 +8,13 @@ Status: Fixed for Phase 0 planning baseline.
 - Router handlers own HTTP translation only; application decisions belong in services or domain modules.
 - Missing data must be represented explicitly and must not be collapsed into `false` or `0`.
 - Official confirmation requirements must remain visible in policy-facing responses.
+- Pydantic v2 strict DTO contracts live under `src/backend/policy_navigator/schemas`.
 
 ## Versioning
 
 MVP endpoints use the `/api/v1` prefix.
 
-## Endpoints
+## Implemented Endpoints
 
 ### `GET /api/v1/health`
 
@@ -54,6 +55,16 @@ WEDDING
 TAX
 CHILDCARE
 ```
+
+## DTO Baseline
+
+The following DTOs are fixed as Phase 0 interface contracts but are not wired to production endpoints yet:
+
+- `CategoryResponse`
+- `PolicyDetailResponse`
+- `DiagnosisRequest`
+- `DiagnosisResponse`
+- `GraphDataResponse`
 
 ## Planned API Surface
 

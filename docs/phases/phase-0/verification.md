@@ -14,7 +14,7 @@
 .\.venv\Scripts\python.exe -m pytest -p no:cacheprovider
 ```
 
-Result: passed. `9 passed, 1 warning`.
+Result: passed. `13 passed, 1 warning`.
 
 Warning: FastAPI/Starlette TestClient reports an `httpx` deprecation warning. This is not blocking Phase 0.
 
@@ -64,3 +64,7 @@ Reason: Compose files and Ruff toolchain are not present in Phase 0.
 - P1-2 pgvector bootstrap SQL is covered by `tests/test_security_baseline.py`.
 - P2-1 FastAPI app factory shape is covered by `tests/test_app_factory.py`.
 - P2-2 Vite API base URL contract is covered by `tests/test_frontend_contract.py`.
+- P1-1 pgvector `vector(1024)` DDL contract is covered by `tests/test_rag_database_contracts.py`.
+- P1-2 FK cascade contract is covered by `tests/test_rag_database_contracts.py`.
+- P2-1 strict Pydantic DTO contract is covered by `tests/test_schema_contracts.py`.
+- P2-2 LLM/vector store abstract interface contract is covered by `tests/test_rag_database_contracts.py`.

@@ -33,3 +33,9 @@ LLM-assisted answers must include:
 - Do not treat absent data as `false` or `0`.
 - Do not generate arbitrary persona, MBTI, or unrelated behavioral labels from insufficient evidence.
 - Do not bypass official source citations for policy conditions, documents, deadlines, or application links.
+
+## Interface Contracts
+
+- `src/ai-engine/ai_engine/interfaces/llm.py` defines `BaseLLMService`.
+- `src/ai-engine/ai_engine/interfaces/vector_store.py` defines `BaseVectorStore`.
+- `BaseVectorStore.embedding_dimensions` is fixed to `1024` for the bge-m3 baseline.
