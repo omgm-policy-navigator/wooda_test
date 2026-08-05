@@ -28,6 +28,7 @@ pytest
 - [User Scenarios](docs/user-scenarios.md)
 - [Requirements](docs/requirements.md)
 - [Data Design](docs/data-design.md)
+- [Database Setup](docs/database.md)
 - [System Architecture](docs/system-architecture.md)
 - [Repository Architecture](docs/architecture.md)
 - [Development](docs/development.md)

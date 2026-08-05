@@ -8,6 +8,8 @@ class Settings(BaseSettings):
     app_env: str = "local"
     log_level: str = "INFO"
     api_prefix: str = "/api/v1"
+    database_url: str = "postgresql+psycopg://wooda:wooda@localhost:5432/wooda_policy"
+    local_llm_url: str = "http://localhost:11434"
 
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
 

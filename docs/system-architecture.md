@@ -133,6 +133,7 @@ Vector Store는 다음 데이터를 소유한다.
 - pgvector 검색
 - 정책 수집 파이프라인
 - 관리자 검수 도구
+- `src/ai-engine`: Local LLM, embedding, RAG runtime
 - Local LLM 런타임
 - Docker 배포 구성
 
