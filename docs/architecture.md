@@ -2,6 +2,8 @@
 
 This repository owns the MVP backend for a Seoul newlywed policy navigator. The frontend, policy ingestion workers, PostgreSQL, pgvector, and local LLM runtime are external boundaries until their implementations are added.
 
+For the full product architecture plan, see [System Architecture](system-architecture.md).
+
 ## Runtime Stack
 
 - Python 3.12

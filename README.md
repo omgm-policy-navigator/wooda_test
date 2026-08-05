@@ -24,7 +24,12 @@ pytest
 
 ## Docs
 
-- [Architecture](docs/architecture.md)
+- [Product Idea](docs/product-idea.md)
+- [User Scenarios](docs/user-scenarios.md)
+- [Requirements](docs/requirements.md)
+- [Data Design](docs/data-design.md)
+- [System Architecture](docs/system-architecture.md)
+- [Repository Architecture](docs/architecture.md)
 - [Development](docs/development.md)
 - [Architecture Decisions](docs/decisions.md)
 - [Troubleshooting](docs/troubleshooting.md)
