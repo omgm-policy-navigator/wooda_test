@@ -35,3 +35,11 @@ The backend owns normalized policy, question, user fact, evaluation, relation, a
 ## MVP Data Model
 
 The first persistent schema should cover `category`, `policy`, `policy_rule`, `question`, `user_fact`, `policy_evaluation`, `policy_relation`, and `policy_document`. `policy_document.embedding` should use pgvector when PostgreSQL is introduced.
+
+## Phase 0 Baseline Documents
+
+- REST API contract: [API Contract](contracts/api.md)
+- Database contract: [Database Contract](contracts/database.md)
+- RAG and LLM contract: [RAG and LLM Contract](contracts/rag-llm.md)
+- Security baseline: [Security](security.md)
+- Phase record: [Phase 0 Plan](phases/phase-0/plan.md)
