@@ -116,15 +116,15 @@ Vector Store는 다음 데이터를 소유한다.
 
 ## 현재 레포의 구현 경계
 
-현재 레포는 FastAPI 백엔드 서비스의 초기 골격을 소유한다.
+현재 레포는 전체 제품 코드 경계를 `src/backend`, `src/frontend`, `src/infra`로 나누며, 현재 실행 가능한 구현은 FastAPI 백엔드 서비스가 소유한다.
 
 현재 구현된 모듈:
 
-- `api`: HTTP route
-- `core`: 설정과 로그
-- `domain`: 정책 도메인 타입
-- `services`: 유스케이스 계층
-- `resources`: DB 도입 전 개발 seed
+- `src/backend/policy_navigator/api`: HTTP route
+- `src/backend/policy_navigator/core`: 설정과 로그
+- `src/backend/policy_navigator/domain`: 정책 도메인 타입
+- `src/backend/policy_navigator/services`: 유스케이스 계층
+- `src/backend/policy_navigator/resources`: DB 도입 전 개발 seed
 
 아직 구현하지 않은 외부 경계:
 

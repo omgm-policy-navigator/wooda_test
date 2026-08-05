@@ -14,11 +14,15 @@ For the full product architecture plan, see [System Architecture](system-archite
 
 ## Module Boundaries
 
-- `src/policy_navigator/api`: HTTP routes and request/response boundaries.
-- `src/policy_navigator/core`: cross-cutting runtime concerns such as settings and structured log formatting.
-- `src/policy_navigator/domain`: policy navigation concepts such as categories, rules, evaluations, and relation types.
-- `src/policy_navigator/services`: application use cases that coordinate domain logic and infrastructure adapters.
-- `src/policy_navigator/resources`: small development seed data only. It must not become the long-term policy data store.
+- `src/backend`: FastAPI backend service and Python package.
+- `src/frontend`: future React/Vite frontend boundary.
+- `src/infra`: future infrastructure, Docker, database, and deployment boundary.
+
+- `src/backend/policy_navigator/api`: HTTP routes and request/response boundaries.
+- `src/backend/policy_navigator/core`: cross-cutting runtime concerns such as settings and structured log formatting.
+- `src/backend/policy_navigator/domain`: policy navigation concepts such as categories, rules, evaluations, and relation types.
+- `src/backend/policy_navigator/services`: application use cases that coordinate domain logic and infrastructure adapters.
+- `src/backend/policy_navigator/resources`: small development seed data only. It must not become the long-term policy data store.
 - `tests`: executable tests mirroring user-visible API behavior and domain rules.
 
 ## Data Ownership

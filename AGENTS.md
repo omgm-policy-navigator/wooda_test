@@ -6,11 +6,15 @@ This repository owns the backend service for the OMGM policy navigator MVP. It p
 
 ## Architecture Rules
 
-- Keep HTTP concerns in `src/policy_navigator/api`.
-- Keep settings and logging in `src/policy_navigator/core`.
-- Keep policy concepts and rule result types in `src/policy_navigator/domain`.
-- Keep use-case orchestration in `src/policy_navigator/services`.
-- Keep temporary seed data in `src/policy_navigator/resources`; do not store real scraped policy corpora there.
+- `src/backend` owns the FastAPI backend package.
+- `src/frontend` owns the future React/Vite application.
+- `src/infra` owns future Docker, database, and deployment wiring.
+
+- Keep backend HTTP concerns in `src/backend/policy_navigator/api`.
+- Keep backend settings and logging in `src/backend/policy_navigator/core`.
+- Keep policy concepts and rule result types in `src/backend/policy_navigator/domain`.
+- Keep use-case orchestration in `src/backend/policy_navigator/services`.
+- Keep temporary backend seed data in `src/backend/policy_navigator/resources`; do not store real scraped policy corpora there.
 - Route handlers should call services instead of owning domain decisions directly.
 - Database, RAG, ingestion, and LLM integrations should be introduced behind adapters with tests before being used by routes.
 
